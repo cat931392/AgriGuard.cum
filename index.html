@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriGuard - Smart Scarecrow System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#4d7c0f', // lime-700 as primary
+                        },
+                        secondary: {
+                            500: '#84cc16', // lime-500 as secondary
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="flex flex-col md:flex-row items-center justify-between gap-8 mb-20">
+            <div class="md:w-1/2 space-y-6">
+                <h1 class="text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-lime-400 to-lime-600">
+                    AgriGuard
+                </h1>
+                <p class="text-xl text-gray-300">
+                    The smart scarecrow that protects your crops with laser precision
+                </p>
+                <div class="flex gap-4">
+                    <a href="#how-it-works" class="bg-lime-600 hover:bg-lime-700 text-white px-6 py-3 rounded-lg font-medium transition">
+                        How It Works
+                    </a>
+                    <a href="#installation" class="border border-lime-600 text-lime-400 hover:bg-lime-900/30 px-6 py-3 rounded-lg font-medium transition">
+                        Get Started
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <img src="http://static.photos/agriculture/640x360/1" alt="Smart scarecrow in field" class="rounded-xl shadow-2xl border-2 border-lime-800/50">
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-12 mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-lime-400 mb-4">How AgriGuard Works</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Our smart scarecrow system detects and deters birds using advanced technology</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 hover:border-lime-600/50 transition">
+                    <div class="w-12 h-12 bg-lime-900/50 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="eye" class="text-lime-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Laser Detection</h3>
+                    <p class="text-gray-400">Advanced sensors detect bird movement within a 10m radius using laser technology.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 hover:border-lime-600/50 transition">
+                    <div class="w-12 h-12 bg-lime-900/50 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="activity" class="text-lime-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Smart Response</h3>
+                    <p class="text-gray-400">Upon detection, the system triggers movement and sound deterrents to scare birds away.</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 hover:border-lime-600/50 transition">
+                    <div class="w-12 h-12 bg-lime-900/50 rounded-lg flex items-center justify-center mb-4">
+                        <i data-feather="shield" class="text-lime-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Crop Protection</h3>
+                    <p class="text-gray-400">Maintains a bird-free zone without harmful chemicals, protecting your harvest naturally.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="py-12 mb-20">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-lime-400 mb-4">The AgriGuard Team</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Meet the innovative minds behind this agricultural revolution</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 text-center">
+                    <div class="w-24 h-24 mx-auto mb-4 rounded-full bg-lime-900/20 flex items-center justify-center">
+                        <i data-feather="user" class="text-lime-400 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold">David Basul</h3>
+                    <p class="text-lime-400 mb-2">Hipster</p>
+                    <p class="text-gray-400">Design & Innovation</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 text-center">
+                    <div class="w-24 h-24 mx-auto mb-4 rounded-full bg-lime-900/20 flex items-center justify-center">
+                        <i data-feather="user" class="text-lime-400 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold">Marchianne Dhel Cervantes Sabido</h3>
+                    <p class="text-lime-400 mb-2">Hipster</p>
+                    <p class="text-gray-400">User Experience</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 text-center">
+                    <div class="w-24 h-24 mx-auto mb-4 rounded-full bg-lime-900/20 flex items-center justify-center">
+                        <i data-feather="code" class="text-lime-400 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold">Jestoni Catig</h3>
+                    <p class="text-lime-400 mb-2">Hacker</p>
+                    <p class="text-gray-400">Technical Development</p>
+                </div>
+                
+                <div class="bg-gray-800 p-6 rounded-xl border border-lime-900/50 text-center">
+                    <div class="w-24 h-24 mx-auto mb-4 rounded-full bg-lime-900/20 flex items-center justify-center">
+                        <i data-feather="dollar-sign" class="text-lime-400 w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold">Rechelle Azuelo</h3>
+                    <p class="text-lime-400 mb-2">Hustler</p>
+                    <p class="text-gray-400">Business Strategy</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Installation Section -->
+        <section id="installation" class="py-12 mb-20 bg-gray-800/50 rounded-xl p-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-lime-400 mb-4">Installation Guide</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Simple steps to set up your AgriGuard system</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-8">
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-lime-900 rounded-full flex items-center justify-center text-lime-400 font-bold">1</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Position Your AgriGuard Unit</h3>
+                        <p class="text-gray-400">Place the smart scarecrow in a central location within your field with clear line of sight to vulnerable crops.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-lime-900 rounded-full flex items-center justify-center text-lime-400 font-bold">2</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Power Connection</h3>
+                        <p class="text-gray-400">Connect to a standard power outlet or solar panel system (solar kit sold separately).</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-lime-900 rounded-full flex items-center justify-center text-lime-400 font-bold">3</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Calibrate Sensors</h3>
+                        <p class="text-gray-400">Use the mobile app to adjust detection range and sensitivity based on your field size.</p>
+                    </div>
+                </div>
+                
+                <div class="flex gap-4">
+                    <div class="flex-shrink-0 w-10 h-10 bg-lime-900 rounded-full flex items-center justify-center text-lime-400 font-bold">4</div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Activate Protection</h3>
+                        <p class="text-gray-400">Turn on the system and let AgriGuard defend your crops 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
